@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+build/
+
+# 逆向调试临时产物
+*.log
+*.CT
+*.zip
+x64dbg/
+*_state.json
+*_candidates.json
+*_backup*.json
+trainer_backups.json
+disasm_*.txt
+fire_func*.txt
+abtest.py
+analyze.py
+monitor.py
+hwbp*.py
+freeze_*.py
+wscan*.py
+w2scan.py
+patch.py
+observe_ps.py
+recoil_ctx.py
+verify_rf.py
